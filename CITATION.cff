@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce dépôt, merci de le citer."
+title: "SCCI-2026 : protocole v1.3, solveur 1D lagrangien et résultats Colab (portes G1 à G7)"
+version: "1.3"
+date-released: 2026-12-22
+doi: 10.5281/zenodo.25517796
+license: Apache-2.0
+authors:
+  - family-names: "Nour Kayad"
+    given-names: "Mohamed"
+    orcid: "https://orcid.org/0009-0002-1443-7599"
+repository-code: "https://github.com/Pr-Nour-kayad-Mohamed/SCCI-2026-v1.3"
