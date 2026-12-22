@@ -1,0 +1,12 @@
+{
+ "result": {
+  "boundary_deficit_rel_err": 8.550493244864167e-10,
+  "mass_drift_rel": 0.0,
+  "note": "Conservation de rho* garantie par construction lagrangienne ; le test porte sur la non-regression et l'identite (4.4).",
+  "passed": true,
+  "shells_ordered": true,
+  "status": "ok",
+  "threshold": 1e-06
+ },
+ "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+}

@@ -1,0 +1,68 @@
+{
+ "author": {
+  "affiliation": "MENFOP, République de Djibouti",
+  "name": "Mohamed Nour Kayad",
+  "orcid": "A_VERIFIER_AVANT_DEPOT"
+ },
+ "date": "2026-12-22",
+ "g2_saturation_rule": {
+  "note": "l'ordre de convergence n'est PAS exige lorsque le changement fin est <= 1e-6 (clause de saturation)",
+  "order_waived_when_final_change_le": 1e-06,
+  "relative_change_threshold_always_required": 0.001
+ },
+ "hashes_to_verify": {
+  "check_command": "grep -h solver_sha256 G*.json S0.json | sort -u  (doit retourner une seule ligne : 861c5d89...)",
+  "colab_gates_summary_sha256": "e45e5ea4a3b1b459f625e1212737e7ce679496591b5dc50b2b5a116c86e248ad",
+  "pip_freeze_sha256": "9ac4e8f4c1102e9055b83e80e8decd23cba2a6d2cb4ed891a4137bdc74b2729d",
+  "solver_normalized_sha256": "6eafb398aa1077cf93cfb1c5ccbf8f38068838e9b4b5e089f4efd1698b02d160",
+  "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+ },
+ "linked_archive": {
+  "step1_manifest_sha256": "51de7cfbe04bd7f3c0bc0a8f9940cf0f8fa8c82228c778047fd6b3e55e2adde1"
+ },
+ "numerical_validation_reported_colab": {
+  "agreement": "ecart relatif <= 1e-10 sur les grandeurs non saturees ; grandeurs au niveau de l'arrondi (changements temporels ~1e-10, ecart a beta=1e-6 ~1e-14, tolerance du solveur ~1e-16) concordent a l'ordre de grandeur",
+  "effect_at_beta1_void_delta_i0_-0.01": {
+   "displacement_pct": 0.79,
+   "velocity_pct": 4.1
+  },
+  "gates_passed": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5",
+   "G6",
+   "G7",
+   "S0"
+  ],
+  "min_margins": {
+   "G2_spatial": 4.6,
+   "S0": 3.3
+  },
+  "stacks": {
+   "colab": "Python 3.13.18 / NumPy 2.4.6 / SciPy 1.16.3",
+   "reference": "Python 3.12 / NumPy 1.26.4 / SciPy 1.13.1"
+  }
+ },
+ "parent": {
+  "manifest_sha256": "6929171c1505a70c97596d054bb2815fd41c01e894f3a8fe4458ca59bc2d3bff",
+  "protocol": "SCCI-2026-v1.2"
+ },
+ "parents_file": "parent_manifests.txt",
+ "protocol_id": "SCCI-2026-v1.3",
+ "reopening_scope": {
+  "1d_lagrangian_solver": "canal_V_uniquement",
+  "canal_R": "neutre_hors_3d_et_covariances",
+  "effet_sur_F": "aucun : o_V reste N tant qu'un v1.4 n'a pas depose A_min(V), la sensibilite recalculee et le k_max autorise"
+ },
+ "rho_b_lock": {
+  "date_decision": "2026-12-22T08:10+03:00",
+  "portee_moyenne_a1_mpc": 2.939,
+  "ratio_rhob_over_Om_rhoc": 3.417,
+  "selected": "B",
+  "sensitivity": "A",
+  "status": "confirme_par_auteur",
+  "valeur_calibration_kg_m3": 9.2e-27
+ }
+}

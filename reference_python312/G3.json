@@ -1,0 +1,16 @@
+{
+ "result": {
+  "diff_beta1_vs_GR": {
+   "p": 0.04097909167336253,
+   "s": 0.007947888158731788
+  },
+  "diff_beta1em6_vs_GR": {
+   "p": 4.000656510077348e-14,
+   "s": 8.88324750502776e-15
+  },
+  "nontrivial_at_beta1": true,
+  "passed": true,
+  "threshold": 1e-06
+ },
+ "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+}

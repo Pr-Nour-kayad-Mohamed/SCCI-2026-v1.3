@@ -1,0 +1,178 @@
+{
+ "G_all": true,
+ "env": {
+  "numpy": "1.26.4",
+  "platform": "Linux-6.1.155-x86_64-with-glibc2.43",
+  "python": "3.12.14",
+  "scipy": "1.13.1",
+  "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+ },
+ "gates": {
+  "G1": {
+   "boundary_deficit_rel_err": 8.550493244864167e-10,
+   "mass_drift_rel": 0.0,
+   "note": "Conservation de rho* garantie par construction lagrangienne ; le test porte sur la non-regression et l'identite (4.4).",
+   "passed": true,
+   "shells_ordered": true,
+   "status": "ok",
+   "threshold": 1e-06
+  },
+  "G2": {
+   "box": {
+    "dy": {
+     "change": 2.0865778848305215e-09,
+     "ok": true
+    },
+    "p": {
+     "change": 6.778710315548481e-11,
+     "ok": true
+    },
+    "s": {
+     "change": 1.754047407668074e-12,
+     "ok": true
+    }
+   },
+   "field_solver_tol": {
+    "dy": {
+     "change": 3.1324993705760875e-17,
+     "ok": true
+    },
+    "p": {
+     "change": 6.260167951351159e-17,
+     "ok": true
+    },
+    "s": {
+     "change": 0.0,
+     "ok": true
+    }
+   },
+   "passed": true,
+   "saturation_clause": "ordre non exige si le changement fin est <= 1e-06 (a inscrire au protocole v1.3)",
+   "spatial": {
+    "dy": {
+     "change_coarse_mid": 0.0008696508182071117,
+     "change_mid_fine": 0.00021756183090801824,
+     "ok": true,
+     "p_nom": 2.0,
+     "p_obs": 1.9990107749051766,
+     "saturated": false
+    },
+    "p": {
+     "change_coarse_mid": 0.000721759536452537,
+     "change_mid_fine": 0.00018056308684670486,
+     "ok": true,
+     "p_nom": 2.0,
+     "p_obs": 1.9990152769148997,
+     "saturated": false
+    },
+    "s": {
+     "change_coarse_mid": 0.0005593553174468315,
+     "change_mid_fine": 0.00013992384466489445,
+     "ok": true,
+     "p_nom": 2.0,
+     "p_obs": 1.999123177096379,
+     "saturated": false
+    }
+   },
+   "threshold_order_dev": 0.2,
+   "threshold_rel_change": 0.001,
+   "time": {
+    "dy": {
+     "change_coarse_mid": 3.787648502367478e-07,
+     "change_mid_fine": 4.563636267549778e-08,
+     "ok": true,
+     "p_nom": 4.0,
+     "p_obs": 3.0530467382883164,
+     "saturated": true
+    },
+    "p": {
+     "change_coarse_mid": 5.814485831201427e-09,
+     "change_mid_fine": 3.613966965600952e-10,
+     "ok": true,
+     "p_nom": 4.0,
+     "p_obs": 4.007996397302103,
+     "saturated": true
+    },
+    "s": {
+     "change_coarse_mid": 2.4780279425795932e-09,
+     "change_mid_fine": 1.568597938590442e-10,
+     "ok": true,
+     "p_nom": 4.0,
+     "p_obs": 3.981644940901142,
+     "saturated": true
+    }
+   }
+  },
+  "G3": {
+   "diff_beta1_vs_GR": {
+    "p": 0.04097909167336253,
+    "s": 0.007947888158731788
+   },
+   "diff_beta1em6_vs_GR": {
+    "p": 4.000656510077348e-14,
+    "s": 8.88324750502776e-15
+   },
+   "nontrivial_at_beta1": true,
+   "passed": true,
+   "threshold": 1e-06
+  },
+  "G4": {
+   "large_k_err": 6.158716965076749e-06,
+   "modes": {
+    "0.001": {
+     "M_minus_1_expected_2beta2Q": 1.9999980000020001,
+     "M_minus_1_measured": 2.000004158718965,
+     "abs_err": 6.158716965076749e-06
+    },
+    "0.3": {
+     "M_minus_1_expected_2beta2Q": 1.834862385321101,
+     "M_minus_1_measured": 1.8348749010242535,
+     "abs_err": 1.2515703152526925e-05
+    },
+    "1.0": {
+     "M_minus_1_expected_2beta2Q": 1.0,
+     "M_minus_1_measured": 1.0000035454979614,
+     "abs_err": 3.5454979614435445e-06
+    },
+    "1000.0": {
+     "M_minus_1_expected_2beta2Q": 1.9999980000020005e-06,
+     "M_minus_1_measured": 1.9999966033562044e-06,
+     "abs_err": 1.3966457961119786e-12
+    },
+    "3.0": {
+     "M_minus_1_expected_2beta2Q": 0.19999999999999998,
+     "M_minus_1_measured": 0.20000003567319238,
+     "abs_err": 3.5673192400054177e-08
+    }
+   },
+   "passed": true,
+   "small_k_err": 1.3966457961119786e-12,
+   "threshold_large": 0.001,
+   "threshold_small": 0.001
+  },
+  "G5": {
+   "N_cross_strong": -0.20538120778494595,
+   "mild_status": "ok",
+   "passed": true,
+   "rule": "integration arretee au croisement ; aucune continuation monoflux",
+   "state_finite_after_halt": true,
+   "strong_status": "shell_crossing"
+  },
+  "G6": {
+   "A": 6.015577354624444e-07,
+   "B": 4.1087760938335795e-06,
+   "passed": true,
+   "threshold": 0.05
+  },
+  "G7": {
+   "max_rel_diff": 0.0,
+   "passed": true,
+   "threshold": 1e-12
+  },
+  "S0": {
+   "max_rel_err_displacement": 0.0015221972501573422,
+   "passed": true,
+   "threshold": 0.005
+  }
+ }
+}

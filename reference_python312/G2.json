@@ -1,0 +1,89 @@
+{
+ "result": {
+  "box": {
+   "dy": {
+    "change": 2.0865778848305215e-09,
+    "ok": true
+   },
+   "p": {
+    "change": 6.778710315548481e-11,
+    "ok": true
+   },
+   "s": {
+    "change": 1.754047407668074e-12,
+    "ok": true
+   }
+  },
+  "field_solver_tol": {
+   "dy": {
+    "change": 3.1324993705760875e-17,
+    "ok": true
+   },
+   "p": {
+    "change": 6.260167951351159e-17,
+    "ok": true
+   },
+   "s": {
+    "change": 0.0,
+    "ok": true
+   }
+  },
+  "passed": true,
+  "saturation_clause": "ordre non exige si le changement fin est <= 1e-06 (a inscrire au protocole v1.3)",
+  "spatial": {
+   "dy": {
+    "change_coarse_mid": 0.0008696508182071117,
+    "change_mid_fine": 0.00021756183090801824,
+    "ok": true,
+    "p_nom": 2.0,
+    "p_obs": 1.9990107749051766,
+    "saturated": false
+   },
+   "p": {
+    "change_coarse_mid": 0.000721759536452537,
+    "change_mid_fine": 0.00018056308684670486,
+    "ok": true,
+    "p_nom": 2.0,
+    "p_obs": 1.9990152769148997,
+    "saturated": false
+   },
+   "s": {
+    "change_coarse_mid": 0.0005593553174468315,
+    "change_mid_fine": 0.00013992384466489445,
+    "ok": true,
+    "p_nom": 2.0,
+    "p_obs": 1.999123177096379,
+    "saturated": false
+   }
+  },
+  "threshold_order_dev": 0.2,
+  "threshold_rel_change": 0.001,
+  "time": {
+   "dy": {
+    "change_coarse_mid": 3.787648502367478e-07,
+    "change_mid_fine": 4.563636267549778e-08,
+    "ok": true,
+    "p_nom": 4.0,
+    "p_obs": 3.0530467382883164,
+    "saturated": true
+   },
+   "p": {
+    "change_coarse_mid": 5.814485831201427e-09,
+    "change_mid_fine": 3.613966965600952e-10,
+    "ok": true,
+    "p_nom": 4.0,
+    "p_obs": 4.007996397302103,
+    "saturated": true
+   },
+   "s": {
+    "change_coarse_mid": 2.4780279425795932e-09,
+    "change_mid_fine": 1.568597938590442e-10,
+    "ok": true,
+    "p_nom": 4.0,
+    "p_obs": 3.981644940901142,
+    "saturated": true
+   }
+  }
+ },
+ "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+}

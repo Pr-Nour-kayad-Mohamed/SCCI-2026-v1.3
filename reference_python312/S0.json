@@ -1,0 +1,8 @@
+{
+ "result": {
+  "max_rel_err_displacement": 0.0015221972501573422,
+  "passed": true,
+  "threshold": 0.005
+ },
+ "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+}

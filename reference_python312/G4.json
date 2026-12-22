@@ -1,0 +1,37 @@
+{
+ "result": {
+  "large_k_err": 6.158716965076749e-06,
+  "modes": {
+   "0.001": {
+    "M_minus_1_expected_2beta2Q": 1.9999980000020001,
+    "M_minus_1_measured": 2.000004158718965,
+    "abs_err": 6.158716965076749e-06
+   },
+   "0.3": {
+    "M_minus_1_expected_2beta2Q": 1.834862385321101,
+    "M_minus_1_measured": 1.8348749010242535,
+    "abs_err": 1.2515703152526925e-05
+   },
+   "1.0": {
+    "M_minus_1_expected_2beta2Q": 1.0,
+    "M_minus_1_measured": 1.0000035454979614,
+    "abs_err": 3.5454979614435445e-06
+   },
+   "1000.0": {
+    "M_minus_1_expected_2beta2Q": 1.9999980000020005e-06,
+    "M_minus_1_measured": 1.9999966033562044e-06,
+    "abs_err": 1.3966457961119786e-12
+   },
+   "3.0": {
+    "M_minus_1_expected_2beta2Q": 0.19999999999999998,
+    "M_minus_1_measured": 0.20000003567319238,
+    "abs_err": 3.5673192400054177e-08
+   }
+  },
+  "passed": true,
+  "small_k_err": 1.3966457961119786e-12,
+  "threshold_large": 0.001,
+  "threshold_small": 0.001
+ },
+ "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+}

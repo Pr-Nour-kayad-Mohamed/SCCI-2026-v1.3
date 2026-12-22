@@ -1,0 +1,4 @@
+SCCI-2026-v1.2 manifeste maître : 6929171c1505a70c97596d054bb2815fd41c01e894f3a8fe4458ca59bc2d3bff
+Archive étape 1 (exécution Colab) manifeste maître : 51de7cfbe04bd7f3c0bc0a8f9940cf0f8fa8c82228c778047fd6b3e55e2adde1
+Notebook 1D manifeste maître : 32eef81dfaf1b0824306a15352417066150b53c3250ad98ab03cfae3d4c234f5
+Résultats de référence (Python 3.12) manifeste : 7dcee99ae5433d2e6a47d8989f9d0700e6331de3e5816233ae0d88454a050b20

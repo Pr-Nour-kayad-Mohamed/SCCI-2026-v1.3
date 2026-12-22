@@ -1,0 +1,11 @@
+{
+ "result": {
+  "N_cross_strong": -0.20538120778494595,
+  "mild_status": "ok",
+  "passed": true,
+  "rule": "integration arretee au croisement ; aucune continuation monoflux",
+  "state_finite_after_halt": true,
+  "strong_status": "shell_crossing"
+ },
+ "solver_sha256": "861c5d89e40e01edfd1341f7c9013b9387058061b29a42b3ccf4d6cbb840d6d0"
+}
