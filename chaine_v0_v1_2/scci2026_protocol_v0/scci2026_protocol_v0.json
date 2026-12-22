@@ -1,0 +1,54 @@
+{
+ "assumptions": [
+  "H1 tube rectiligne, axe dans le plan du ciel, orientation connue a priori",
+  "H2 lentille mince, ciel plat, L_ang=2R/D_A",
+  "H3 A=(4 pi G kappa2/c^2) D_ls/D_s",
+  "H4 gamma_1=-A/(2 theta), gamma_2=0",
+  "H5 bruit de forme seul, sigma_e=0.26 par composante",
+  "H6 LCDM plat Om=0.31 h=0.68"
+ ],
+ "date": "2026-12-22",
+ "decision_rules": {
+  "bayes_factor_reject_threshold": 10,
+  "detect": ">=5 sigma dans >=2 canaux independants, Delta Omega^2 compatibles",
+  "multiple_comparisons": "Bonferroni 0.05/4",
+  "reject": "UL95(A) < A_min (A_min a deriver de Delta Omega^2 avant les donnees)"
+ },
+ "files_sha256": {
+  "forecast/forecast_lensing.csv": "d8d6a938052f2d493b61622e96093cfb1436112379ec8f26145ae76c7d0b1e41",
+  "forecast/validation.json": "7f468155c95b963c52d6daee7deb79b1ead76bac45c75cb15e5212af2007ce8f",
+  "scci2026_lensing_sim.py": "86cb3c72300682d458244affb13bd9a8e98e33440607612eb99f5df9857954db"
+ },
+ "geometry": {
+  "n_bins_log": 12,
+  "theta_max_deg": 10.0,
+  "theta_min_deg": 0.5,
+  "z_source_grid": [
+   0.8,
+   1.0,
+   1.5
+  ]
+ },
+ "lens": {
+  "R_void_mpc": 62,
+  "object": "Vide de Bootes",
+  "source": "Wikipedia: rayon 62 Mpc, centre a 700 Mal, RA 14h50, Dec +46 deg",
+  "z_lens": 0.05
+ },
+ "model": "rho=kappa2/(2 r^2); alpha(b)=4 pi G kappa2/c^2 ln(b/r0) (SCCI-2026, eq. 8-11)",
+ "protocol_id": "SCCI-2026-LENSING-v0",
+ "seed": 20261222,
+ "status": "parametres de sensibilite figes; amplitude minimale A_min NON FIXEE",
+ "surveys": {
+  "DESI": {
+   "footprint_deg2": 14000,
+   "imagerie_sol_n_arcmin2_illustratif": 6.0,
+   "role": "redshifts spectroscopiques (definition du vide/tube) ; aucun cisaillement"
+  },
+  "Roman_HLWAS": {
+   "area_deg2": 2283,
+   "n_eff_arcmin2": 29.2,
+   "source": "arXiv 2612.17930: 240 M formes en bande H sur 2283 deg2 (n = 240e6/(2283*3600))"
+  }
+ }
+}

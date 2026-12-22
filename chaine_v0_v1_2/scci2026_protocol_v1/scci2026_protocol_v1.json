@@ -1,0 +1,76 @@
+{
+ "coherence_K": "vrai si les amplitudes de signal des canaux R et V sont compatibles a 2 sigma pour un meme jeu de parametres du modele",
+ "date": "2026-12-22",
+ "decision_functional": {
+  "entree_manquante": "traitee comme N, jamais d'exception",
+  "file": "scci2026_v1_decision_functional.py",
+  "n_combinations_enumerees": 324,
+  "proprietes_verifiees": "totalite, monotonie en refutation, aucun soutien cree par retrait de preuve, K sans effet sauf deux detections, L refute implique REJECTED",
+  "signature": "F(G,o_L,o_S,o_R,o_V,K)",
+  "verdicts": [
+   "INVALID_NUMERICS",
+   "REJECTED",
+   "REVISE",
+   "UNDETERMINED",
+   "SUPPORTED_PROVISIONAL"
+  ]
+ },
+ "files_sha256": {
+  "decision_table_all_combinations.csv": "9dfacc1312e1ace650ca83f4dd07c5b65df60c870844c99186526039f7195474",
+  "functional_verification.json": "5135415c522f402e3da4e7dc3b56d8fb6f15381c795bb756e106a30f2ce6a501",
+  "outcome_tables.csv": "d4731a2c94d896ee1cdc1acde11cc331f33f1c2372d87a42172e464622a707d3",
+  "scci2026_v1_decision_functional.py": "9f18f9c0d1a3229aa68f6d5c45543e6c182e6900df79059d72b8f5cb96469c1c",
+  "scci2026_v1_observables.py": "3d26f8ab1eddd5f15dd61da2a931568c4c1ce80782005ea5d17c9d94e6367573",
+  "unit_tests.json": "4886e921099ffe11e3347ab3a21d4f7db6b6be9b854ff4e8458d66bfd24cd553"
+ },
+ "model_reference": "SCCI-2026 formulation et audit critique, version du 10 novembre 2026 : action (2.1)-(2.2), fermeture lineaire (6.3)-(6.4)",
+ "portes_numeriques_G": {
+  "G1_conservation_masse_relative_max": 1e-06,
+  "G2_changement_relatif_resolution_doublee_max": 0.001,
+  "G2_ordre_observe_ecart_max": 0.2,
+  "G3_limite_beta_zero_ecart_relatif_max": 1e-06,
+  "G4_ecart_M_limite_k_grand_max": 0.001,
+  "G4_ecart_M_limite_k_petit_max": 0.001,
+  "G5_croisement_coquilles": "detecte et traite ; aucune continuation monoflux apres croisement",
+  "G6_validite_quasi_statique_ratio_max": 0.05,
+  "G7_conditions_initiales_GR_vs_scalaire_ecart_relatif_max": 1e-12,
+  "regle": "G vaut vrai seulement si toutes les portes sont franchies",
+  "statut": "valeurs proposees a valider avant depot v1.1"
+ },
+ "protocol_id": "SCCI-2026-v1",
+ "seuils_statistiques": {
+  "bonferroni_n_tests": 4,
+  "covariance": "estimee sur catalogues simules reproduisant estimateur et selection ; facteur de Hartlap (N-p-2)/(N-1)",
+  "detection_sigma": 5.0,
+  "niveau_limite_superieure_unilaterale": 0.9875,
+  "sensibilite_min_SN_prevu": 3.0
+ },
+ "status": "PARTIEL : logique de decision, portes numeriques et estimateurs figes ; amplitudes A_min des canaux R et V NON FIXEES. Tant qu'un v1.1 ne les depose pas avant les donnees, ces canaux renvoient N (A_MIN_UNSET).",
+ "supersedes": {
+  "manifest_sha256": "eaa784d5ca2dde2cf76f2433d711d2ce369c310214f5b0b54ecf474fdf8ff7e4",
+  "motif": "v0 vise le tube cylindrique et le lentillage logarithmique, retires ou non demontres dans la version critique du 10 novembre 2026",
+  "protocol": "SCCI-2026-LENSING-v0"
+ },
+ "tests": {
+  "L": {
+   "contenu": "charge scalaire des corps de laboratoire, ecrantage (9.1), signal differentiel MICROSCOPE (9.2) et limite Yukawa de balance de torsion",
+   "regle": "R si le signal predit depasse la borne experimentale a niveau Bonferroni",
+   "type": "nul"
+  },
+  "R": {
+   "A_min": null,
+   "contenu": "multipoles RSD l=0,2,4 avec projection AP (7.8)-(7.12), vraisemblance (10.1) avec facteur de Hartlap",
+   "type": "signal"
+  },
+  "S": {
+   "contenu": "residu du diagramme de Hubble SN Ia par rapport au meilleur LCDM plat, terme de pente ou de marche en z",
+   "tolerance_mag": 0.02,
+   "type": "nul"
+  },
+  "V": {
+   "A_min": null,
+   "contenu": "correlation vides-galaxies (7.7), centres de vides en espace des redshifts, reponse AP du detecteur de vides",
+   "type": "signal"
+  }
+ }
+}

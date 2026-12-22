@@ -1,0 +1,36 @@
+{
+ "corrections_vs_v1.1_review": {
+  "SNR_R_B": 0.57,
+  "beta2_pour_SNR3_V_A": 216,
+  "beta2_pour_SNR3_V_B": 25,
+  "eps_R_B": "2,69 % (non 2,82 %)",
+  "eps_V_A": "0,14 % (non 0,10 %)",
+  "eps_V_B": "1,21 %",
+  "facteur_B_sur_A": "8,6 pour R et V (non 12 pour V)",
+  "linearite": "0,33 % max aux cellules utilisees ; 1,46 % au bord k=0,3 ; seuil 2 %"
+ },
+ "date": "2026-12-22",
+ "files_sha256": {
+  "checks_summary.json": "8bfeaf2e5193d565e8d740cbe76cda657878e86f693287119fd230c7f616bb43",
+  "conclusion_v1_2.md": "c2083032f43581f5e86912fd24449363da365abc073f6d83669ca2b544d3ddee",
+  "kmax_thresholds.csv": "81a2082c25b6d6f23c9b96d50720171cb0d0c874403c27f65e9bdb5fb867ddf7",
+  "linearity_check.csv": "991214a674e8a49777b4196f9a8f463be6b9b0bd36262d5020b8521cd029b882",
+  "scci2026_v1_1_response_table.py": "68f2fe3739d52cba0b871b2633b644caf314419854a25a3c31e232172a2f7e66",
+  "scci2026_v1_2_checks.py": "d5a2ceda5030c654deedf62c522b7e530ed0f4bf091b820894c4bfd1793006db"
+ },
+ "parent": {
+  "manifest_sha256": "d982a45fb5b8ce8f649b13b165c05b3d5da338256ec82085f99226044a79d352",
+  "protocol": "SCCI-2026-v1.1"
+ },
+ "protocol_id": "SCCI-2026-v1.2",
+ "rho_b_lock": "inchange : choix B propose, confirmation de l'auteur requise",
+ "statut_F": {
+  "o_R": "N pour k_max <= 0,14 Mpc^-1",
+  "o_V": "N pour k_max <= 0,10 Mpc^-1",
+  "verdicts_atteignables": [
+   "REJECTED",
+   "REVISE",
+   "UNDETERMINED"
+  ]
+ }
+}

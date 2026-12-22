@@ -1,0 +1,21 @@
+{
+ "G_false_implies_invalid": true,
+ "G_true_never_invalid": true,
+ "K_irrelevant_unless_two_detections": true,
+ "L_refute_implies_rejected": true,
+ "all_ok": true,
+ "any_R_implies_rejected_or_revise": true,
+ "counts_by_verdict": {
+  "INVALID_NUMERICS": 162,
+  "REJECTED": 82,
+  "REVISE": 52,
+  "SUPPORTED_PROVISIONAL": 2,
+  "UNDETERMINED": 26
+ },
+ "expected_n_combinations": 324,
+ "monotone_in_refutation": true,
+ "n_combinations": 324,
+ "support_not_created_by_removing_evidence": true,
+ "supported_requires": true,
+ "totality_and_range": true
+}

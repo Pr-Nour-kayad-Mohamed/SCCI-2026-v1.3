@@ -1,0 +1,18 @@
+{
+ "AP_changes_monopole": true,
+ "all_ok": true,
+ "chi2_diag": 3.0,
+ "const_spectrum_monopole_err": 0.0,
+ "const_spectrum_quadrupole_abs": 6.152858628411538e-16,
+ "hartlap_factor_N500_p20": 0.9579158316633266,
+ "identity_alpha1_kaiser_max_rel_err": 7.893685705084863e-14,
+ "jacobian_uniform_flow_err": 0.0,
+ "mu2_decomposition_err": 2.220446049250313e-16,
+ "pass_chi2_diag": true,
+ "pass_const_spectrum": true,
+ "pass_identity_alpha1": true,
+ "pass_jacobian": true,
+ "pass_mu2": true,
+ "pass_quadrature": true,
+ "quadrature_convergence_max_rel_diff": 3.743449994431103e-11
+}

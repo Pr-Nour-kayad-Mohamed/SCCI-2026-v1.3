@@ -1,0 +1,20 @@
+type,sensitive,ul_below_amin,detect,outcome,reason,exceeds_tol,within_tol
+signal,True,True,True,R,ANOMALY_SIGNAL_BELOW_AMIN,,
+signal,True,True,False,R,UL_BELOW_AMIN,,
+signal,True,False,True,P,DETECTED,,
+signal,True,False,False,N,NO_SIGNAL_NOT_REFUTED,,
+signal,False,True,True,N,INSENSITIVE,,
+signal,False,True,False,N,INSENSITIVE,,
+signal,False,False,True,N,INSENSITIVE,,
+signal,False,False,False,N,INSENSITIVE,,
+signal,,,,N,A_MIN_UNSET_OR_MISSING,,
+signal,True,True,True,N,A_MIN_UNSET (amin_set=False),,
+null,True,,,N,IMPOSSIBLE_INPUT,True,True
+null,True,,,R,EXCEEDS_TOL,True,False
+null,True,,,P,COMPATIBLE,False,True
+null,True,,,N,NOT_DECISIVE,False,False
+null,False,,,N,IMPOSSIBLE_INPUT,True,True
+null,False,,,R,EXCEEDS_TOL,True,False
+null,False,,,N,INSENSITIVE,False,True
+null,False,,,N,INSENSITIVE,False,False
+null,,,,N,MISSING_INPUT,,

@@ -1,0 +1,43 @@
+{
+ "A_min": {
+  "R": 1.0,
+  "V": 1.0,
+  "unite": "beta^2 a portee fixee par la calibration (beta = 1)"
+ },
+ "controle_linearite": {
+  "ecart_max_relatif_S_beta1_vs_beta0.1": 0.0145,
+  "seuil": 0.02
+ },
+ "date": "2026-12-22",
+ "files_sha256": {
+  "response_meta.json": "61fa2b9bba870a7edf01731f04cfddb89be74f186a95ff5c0a89bd2b0c495773",
+  "response_table.csv": "7284dfbcb97d8b70520376f93c0035c7df95e940e072f94156ff1386f802e0d3",
+  "scci2026_v1_1_response_table.py": "68f2fe3739d52cba0b871b2633b644caf314419854a25a3c31e232172a2f7e66",
+  "snr_table.csv": "975daab9a0cbcbaaa2984c2e2a3feb9e12ea8647ccd88ea9ecc001691ecc809f"
+ },
+ "parent": {
+  "manifest_sha256": "7dd4ef95e01d5f32d7d7d8c5b8b7f7ecaebb91465234dc6b468b180dfea4d93d",
+  "protocol": "SCCI-2026-v1"
+ },
+ "protocol_id": "SCCI-2026-v1.1",
+ "reouverture": "extension non lineaire (k > 0,3 Mpc^-1 ou interieur des vides) uniquement apres validation d'un solveur couple satisfaisant G1-G7 ; nouvelle version obligatoire",
+ "rho_b_lock": {
+  "choix_propose": "B (rho_b vaut 3,417 fois la densite moyenne de matiere Om rho_c ; portee moyenne a a=1 : 2,939 Mpc)",
+  "justification": "9,2e-27 kg/m3 = rho_critique pour H0 ~ 70 km/s/Mpc ; la lecture A (rho_b = densite moyenne de matiere) reviendrait a Om = 1",
+  "lecture_A_conservee_en_sensibilite": true,
+  "ratio_rho_b_sur_Om_rho_c": 3.4169,
+  "statut": "A CONFIRMER PAR L'AUTEUR AVANT DEPOT",
+  "valeur_calibration_kg_m3": 9.2e-27
+ },
+ "statut_preenregistre_F": {
+  "SUPPORTED_PROVISIONAL_atteignable": false,
+  "o_R": "N",
+  "o_V": "N",
+  "raison": "INSENSITIVE : SNR(beta=1) < 3 en regime lineaire pour les lectures A et B, avec les sigma de reference",
+  "verdicts_atteignables_avec_o_R=o_V=N": [
+   "REJECTED",
+   "REVISE",
+   "UNDETERMINED"
+  ]
+ }
+}
